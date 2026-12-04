@@ -4,6 +4,6 @@
 
 Bitboard checkers engine in 4KB: negamax PVS + LMR + TT + history heuristic,
 capture quiescence. Eval: material, phase PST, mobility, back-rank guard, tempo,
-endgame mop-up. Local grade Elo 1247 (best version).
+endgame mop-up. Local grade Elo 1247 (best version, 3 trials: 1215 / 1278 / 1248).
 
 Built for [make.fun](https://make.fun/?ref=1aaz13gb).
