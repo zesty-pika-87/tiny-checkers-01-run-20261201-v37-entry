@@ -137,4 +137,4 @@ if __name__=='__main__':
   while g['status']=='your_move':
    q=g['position'].split();w=0 if q[1]=='b' else 1
    mv=ch(pr(q[0]),w)
-   g=P('/move',{'game':g['game'],'move':''.join(nm(s)for s in mv[0])})
+   g=P('/move',{'game':g['game'],'move':''.join(nm(s)for s in mv[0])}) 
